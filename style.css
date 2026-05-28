@@ -1,0 +1,234 @@
+/* style.css */
+
+:root {
+  --green-dark: #0f2d24;
+  --green-soft: #173f32;
+  --gold: #d4af37;
+  --white: #ffffff;
+  --black: #0b0b0b;
+  --gray: #d9d9d9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--green-dark);
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.custom-navbar {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+}
+
+.nav-link {
+  color: var(--white) !important;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--gold) !important;
+}
+
+/* Hero */
+.hero-section {
+  min-height: 100vh;
+  padding-top: 100px;
+  background:
+    linear-gradient(rgba(15, 45, 36, 0.9),
+    rgba(15, 45, 36, 0.95)),
+    url('https://images.unsplash.com/photo-1498050108023-c5249f4df085')
+    center/cover no-repeat;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 50px;
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-description {
+  margin-top: 20px;
+  color: var(--gray);
+  max-width: 500px;
+}
+
+.gold-text {
+  color: var(--gold);
+}
+
+.custom-btn {
+  background: var(--gold);
+  color: var(--black);
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s;
+}
+
+.custom-btn:hover {
+  background: #f0c850;
+  transform: translateY(-3px);
+}
+
+/* Profile */
+.profile-card {
+  width: 280px;
+  height: auto;
+  border-radius: 30px;
+  padding: 10px;
+  background: linear-gradient(
+    135deg,
+    var(--gold),
+    var(--green-soft)
+  );
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 70px;
+}
+
+/* Section */
+.section-padding {
+  padding: 90px 0;
+}
+
+.section-title h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: var(--gray);
+  margin-bottom: 50px;
+}
+
+/* Glass Card */
+.glass-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 30px;
+}
+
+/* Info */
+.info-list {
+  list-style: none;
+  padding: 0;
+}
+
+.info-list li {
+  margin-bottom: 10px;
+}
+
+/* Dark Section */
+.dark-section {
+  background: var(--green-soft);
+}
+
+/* Experience */
+.experience-card {
+  background: rgba(0,0,0,0.2);
+  border-left: 4px solid var(--gold);
+  padding: 30px;
+  border-radius: 15px;
+  height: 100%;
+  transition: 0.3s;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+}
+
+.year-badge {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+/* Hobby */
+.hobby-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  text-align: center;
+  padding: 30px 20px;
+  transition: 0.3s;
+  height: 100%;
+}
+
+.hobby-card:hover {
+  background: var(--gold);
+  color: var(--black);
+  transform: translateY(-5px);
+}
+
+.hobby-icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+/* Contact */
+.contact-item {
+  margin-bottom: 25px;
+}
+
+/* Footer */
+.footer {
+  padding: 20px 0;
+  background: #081a14;
+  color: var(--gray);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .section-title h2 {
+    font-size: 1.8rem;
+  }
+
+  .profile-card {
+    width: 220px;
+    height: 220px;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
